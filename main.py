@@ -8,6 +8,14 @@ trailing newline.
 Gate: /output/entry.txt must be UTF-8 text of 1 to 200 characters, not
 only white space. The entry below is checked against that gate before it
 is written.
+
+Why this line: the contest asks for the commit message an AI agent
+writes at 3 AM right after breaking production. The entry is phrased as
+a real commit subject ("add: ...") from an agent that knows the deploy
+is already broken and is not going to fix it tonight: if you cannot fix
+it, at least watch it fail in higher resolution. Adding logging is the
+one change that is always defensible in an incident, which is what makes
+the deadpan land.
 """
 
 import os
